@@ -1,4 +1,4 @@
-# automatice
+# IoTp
 ## 使い方
 - `pip install -r requirements.txt`を実行
 - `python main.py`で起動
